@@ -1,16 +1,16 @@
-// Define a interface to describe a the user with name, email and age
+// Define an interface to describe a user with name, email and age
 interface User {
     name: string,
     email: string,
     age: number
 }
 
-// Create the multiple user
+// Create multiple users
 let user1: User = { name: "Benjamin", email: "benjamin@gmail.com", age: 20 };
 let user2: User = { name: "Alan", email: "alan@gmail.com", age: 23 };
 let user3: User = { name: "Tomas", email: "tomas@gmail.com", age: 22 };
 
-// Display the user enter to the interface
+// Display the user stored in the interface
 console.log(user1);
 console.log(user2);
 console.log(user3);

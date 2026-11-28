@@ -12,7 +12,7 @@ let product: Product = { id: 1, name: "Master en Inteligencia Artificial", price
 // Display the product information
 console.log(product);
 
-// Test update each propertie
+// Test updating each property
 product.id = 2;
 product.name = "Master en Desarrollo Web Full Stack";
 product.price = 1500;

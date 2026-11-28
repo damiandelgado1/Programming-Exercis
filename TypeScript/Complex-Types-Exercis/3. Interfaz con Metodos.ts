@@ -10,11 +10,12 @@ interface MusicPlayer {
     change(name: string, singer:string, genre: string, duration: number): string;
 }
 
-// Create a object to fulfilled
+// Create an object that fulfills the interface
 const musicList: MusicPlayer = {
     name: "Wake Up",
     singer: "NEFFEX",
     genre: "Hip-Hop/Rap",
+    duration: 427,
 
     // Use play method to play song
     play(name: string, singer: string, genre: string, duration: number): string {
@@ -66,7 +67,7 @@ const musicList: MusicPlayer = {
     }
 }
 
-// Display the current song play
+// Play the current song
 musicList.play("Wake Up", "NEFFEX", "Hip-Hop/Rap", 426);
 musicList.pause("Wake Up");
 musicList.change("Purpose", "NEFFEX", "Hip-Hop/Rap", 346);

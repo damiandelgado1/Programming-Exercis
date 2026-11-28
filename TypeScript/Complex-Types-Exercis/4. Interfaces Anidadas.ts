@@ -5,21 +5,21 @@ interface Address {
     country: string
 }
 
-// Create a interface to storage worker information
+// Create an interface to store worker information
 interface Workers {
     name: string,
     email: string,
     role: string
 }
 
-// Create a interface to company for include the address and worker interface
+// Create an interface for a company that includes the address and worker information
 interface Company {
     name: string,
     address: Address,
     workerList: Workers[]
 }
 
-// Create a function to recevie the worker name of the company
+// Create a function for recevie the worker name of the company
 function getCompany(company: Company): string[] {
 
     // Create a list to save worker name

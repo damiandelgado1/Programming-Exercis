@@ -4,7 +4,7 @@ interface Validators {
     password: string
 }
 
-// Create a function for check the logic functions fulfilled the validators
+// Create a function to validate the input values
 function checkValidators(validators: Validators): Boolean[] {
     
     // Create a list to storage the validators
