@@ -1,0 +1,32 @@
+.persons {
+  display: flex;
+  flex-direction: row;
+  flex-wrap: wrap;
+  gap: 20px;
+  justify-content: center;
+}
+
+.person {
+  padding: 20px;
+  width: 300px;
+}
+
+.person > .name-person {
+  font-size: 20px;
+}
+
+.person > .profession-person {
+  font-size: 16px;
+  position: relative;
+  left: 10px;
+  bottom: 20px;
+  text-align: left;
+}
+
+.person > .description-person {
+  font-size: 14px;
+  position: relative;
+  left: 10px;
+  bottom: 15px;
+  text-align: left;
+}
