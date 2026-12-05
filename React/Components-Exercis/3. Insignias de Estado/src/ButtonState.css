@@ -1,0 +1,36 @@
+.buttons {
+    display: flex;
+    flex-direction: column;
+    flex-wrap: wrap;
+    gap: 30px;
+    margin: 10px;
+    width: 80px;
+}
+
+.active-state {
+    background-color: green;
+    border: none;
+    font-size: 20px;
+    padding: 5px;
+}
+
+.pending-state {
+    background-color: yellow;
+    border: none;
+    font-size: 20px;
+    padding: 5px;
+}
+
+.error-state {
+    background-color: red;
+    border: none;
+    font-size: 20px;
+    padding: 5px;
+}
+
+.completed-state {
+    background-color: green;
+    border: none;
+    font-size: 20px;
+    padding: 5px;
+}

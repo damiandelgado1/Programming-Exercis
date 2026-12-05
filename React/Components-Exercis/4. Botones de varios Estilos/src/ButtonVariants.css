@@ -1,0 +1,36 @@
+.buttons {
+    display: flex;
+    flex-direction: column;
+    flex-wrap: wrap;
+    gap: 30px;
+    margin: 30px;
+    width: 80px;
+}
+
+.main-button {
+    background-color: blue;
+    border: none;
+    font-size: 14px;
+    padding: 10px;
+}
+
+.secondary-button {
+    background-color: gray;
+    border: none;
+    font-size: 14px;
+    padding: 10px;
+}
+
+.danger-button {
+    background-color: red;
+    border: none;
+    font-size: 14px;
+    padding: 10px;
+}
+
+.desactivate-button {
+    background-color: #6b7280;
+    border: none;
+    font-size: 14px;
+    padding: 10px;
+}

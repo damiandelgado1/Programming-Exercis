@@ -1,0 +1,30 @@
+.company-information {
+    margin: 20px;
+    text-align: left;
+}
+
+.company-name {
+    font-size: 24px;
+    text-align: left;
+}
+
+.company-phrase {
+    font-size: 20px;
+    text-align: left;
+}
+
+.company-description {
+    font-size: 16px;
+    margin: 20px;
+    text-align: left;
+}
+
+.company-footer {
+    margin: 20px;
+    text-align: left;
+}
+
+.company-name-year {
+    font-size: 16px;
+    text-align: left;
+}
