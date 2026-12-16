@@ -2,7 +2,7 @@ import { useState } from "react"
 import "./Light.css"
 
 // Create a function for check the light state
-function LightState(light) {
+function LightState({ light }) {
     
     // If the light state is on
     if (light) {
