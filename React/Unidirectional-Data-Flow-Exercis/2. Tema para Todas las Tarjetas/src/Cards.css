@@ -1,0 +1,29 @@
+.change-theme {
+    margin: 0 auto;
+    width: 100px;
+    height: 40px;
+}
+
+.cards {
+    display: flex;
+    flex-direction: row;
+    flex-wrap: wrap;
+    gap: 30px;
+    justify-content: center;
+    margin: 30px;
+}
+
+.card {
+    padding: 20px;
+    width: 280px;
+}
+
+.card-name {
+    font-size: 26px;
+    text-align: center;
+}
+
+.card-description {
+    font-size: 14px;
+    text-align: left;
+}
